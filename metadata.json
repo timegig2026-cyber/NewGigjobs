@@ -1,0 +1,6 @@
+{
+  "name": "Wayfinder OSM",
+  "description": "Live user location map powered by OpenStreetMap and browser geolocation with zero API costs.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
